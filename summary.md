@@ -2,6 +2,20 @@
 
 This file contains cumulative summaries and stock ticker verdicts extracted from the InvestTalk podcast.
 
+## Episode: Nvidia's China Export Control Crisis Is Heating Up Again
+**Date:** 2026-12-01
+
+### Topic Summary
+The primary economic and market topic discussed in the podcast is the core foundation of American capitalism, market trust, and corporate governance—specifically highlighted in the context of recent controversies surrounding leadership accountability and U.S. export controls within the technology and semiconductor sectors. The hosts analyze how strict adherence to shareholder rights, transparency, and regulatory compliance are essential for maintaining a healthy economic environment and low cost of capital. Furthermore, they examine broader macro trends, including inflation dynamics, shifting energy landscapes, and underlying divergences between rallying equity markets and underlying credit conditions.
+
+### Stock Discussions & Verdicts
+| Ticker | Verdict | Reason |
+|---|---|---|
+| [NET](https://www.google.com/finance/quote/NET:NASDAQ) | Sell | The stock has a very high P/E ratio of 139, a high price-to-sales ratio around 43, and a negative return on equity. The company consistently issues shares instead of buying them back, and if multiples contract during a down cycle, it could face massive losses. |
+| [DB](https://www.google.com/finance/quote/DB:NYSE) | Watchlist | The stock is relatively cheap with a single-digit P/E and a price-to-book ratio of 0.7, and could benefit if the European economy outperforms the US. However, it has a history of taking high risks, and its heavy reliance on the investment banking division makes it vulnerable if credit markets tighten. |
+
+---
+
 ## Episode: Black Friday Spending Hit a Record — What It Really Tells Us About the Consumer
 **Date:** 2026-11-30
 
