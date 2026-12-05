@@ -2,6 +2,26 @@
 
 This file contains cumulative summaries and stock ticker verdicts extracted from the InvestTalk podcast.
 
+## Episode: Is India GDP Growth in 2026 the Emerging Market Story Investors Are Missing?
+**Date:** 2026-12-04
+
+### Topic Summary
+The main topic of this podcast episode is the economic and market performance of **India** and its role as a rising economic powerhouse among emerging markets. 
+
+The hosts discuss how India's strong consumer spending has driven better-than-forecasted GDP growth, reinforcing its status as one of the fastest-growing large economies in the world. This trend is highlighted as part of a broader shift in Asia—alongside strong economic signals from places like Taiwan driven by AI demand—indicating that global investors may currently be underweight in these high-performing Asian markets.
+
+### Stock Discussions & Verdicts
+| Ticker | Verdict | Reason |
+|---|---|---|
+| [DAC](https://www.google.com/finance/quote/DAC:NYSE) | Hold | The company has experienced strong year-to-date performance and robust earnings beating estimates, driven by a tight charter market and solid dividends. However, with expected new ship capacity entering the market, investors should consider trimming and taking some profits rather than selling completely. |
+| [PANW](https://www.google.com/finance/quote/PANW:NASDAQ) | Sell | The stock is trading at 102 times forward earnings, which is its highest in 5 years, following a non-fundamentals related pop. Investors are advised to take the win, trim positions, and reallocate. |
+| [BA](https://www.google.com/finance/quote/BA:NYSE) | Neutral | Not discussed in the transcript. |
+| [CRWD](https://www.google.com/finance/quote/CRWD:NASDAQ) | Neutral | Mentioned alongside Palo Alto Networks as being up significantly over the past year, but specific analysis and recommendations were focused primarily on trimming cybersecurity gains generally due to high valuations and market fears. |
+| [ZS](https://www.google.com/finance/quote/ZS:NASDAQ) | Neutral | Not discussed in the transcript. |
+| [FTNT](https://www.google.com/finance/quote/FTNT:NASDAQ) | Neutral | Not discussed in the transcript. |
+
+---
+
 ## Episode: OPEC+ Breakdown: What Internal Rifts Mean for Oil Prices and Energy Investors
 **Date:** 2026-12-03
 
