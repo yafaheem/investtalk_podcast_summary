@@ -2,6 +2,28 @@
 
 This file contains cumulative summaries and stock ticker verdicts extracted from the InvestTalk podcast.
 
+## Episode: Is Crypto Worth Investing in Anymore? Bitcoin's Multi-Year Low Changes the Math
+**Date:** 2026-12-07
+
+### Topic Summary
+**Main Market & Economic Topic**
+
+The podcast hosts discussed several overarching economic and market themes, focusing significantly on the macroeconomic and structural headwinds facing the cryptocurrency market, the rise of prediction markets, and demographic shifts impacting the U.S. labor force.
+
+Regarding digital assets, the hosts explored whether Bitcoin remains a viable investment given a severe drawdown, institutional outflows, and changing correlations with global equities. They noted that while historically viewed as an uncorrelated portfolio diversifier, Bitcoin's correlation with equities has risen, rendering it a less effective hedge during market sell-offs. Furthermore, high benchmark Treasury yields present a stiff opportunity cost for zero-yield assets, altering the traditional investment thesis for crypto.
+
+The episode also highlighted a regulatory shift involving the Commodity Futures Trading Commission (CFTC), which approved a federal framework to regulate prediction markets. The hosts cautioned retail investors against confusing these outcome-based contracts with traditional equities and bonds in their investment portfolios. Lastly, the hosts analyzed a striking discrepancy between Congressional Budget Office (CBO) projections and actual labor force data. Driven heavily by lower-than-projected immigration and declining labor force participation, the shrinking labor force creates a structural constraint on the U.S. economy's long-term growth ceiling, impacting potential GDP, corporate revenues, and fiscal tax baselines independently of cyclical monetary policy.
+
+### Stock Discussions & Verdicts
+| Ticker | Verdict | Reason |
+|---|---|---|
+| [OTIS](https://www.google.com/finance/quote/OTIS:NYSE) | Watchlist | The company faces margin compression in its core service segment despite sales growth, and momentum has been weak; the host prefers to pass for now and put it on a watchlist. |
+| [ROST](https://www.google.com/finance/quote/ROST:NASDAQ) | Sell | Ross Stores issued disappointing Q4 guidance showing a significant slowdown in comps, and the host struggles to buy companies after bad guidance. |
+| [T](https://www.google.com/finance/quote/T:NYSE) | Sell | AT&T is described as a debt-laden destroyer of capital with a massive amount of debt relative to market cap and a slow bleed of lost market share; the host advises taking the loss and finding a better investment. |
+| [MELI](https://www.google.com/finance/quote/MELI:NASDAQ) | Buy | MercadoLibre benefits from strong secular growth and a powerful ecosystem flywheel combining e-commerce, logistics, and fintech in Latin America, though the host suggests sizing down due to margin compression and credit risk. |
+
+---
+
 ## Episode: Is India GDP Growth in 2026 the Emerging Market Story Investors Are Missing?
 **Date:** 2026-12-04
 
