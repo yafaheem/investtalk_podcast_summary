@@ -4176,5 +4176,41 @@
         "reason": "Adobe has pulled back significantly due to fears that AI image and video generators will hurt its business, but the host believes these fears are overblown since Adobe is successfully integrating AI (Firefly) into its sticky ecosystem. Forward P/E has compressed to around 22-23x, making it an interesting valuation zone for long-term investors to start nibbling."
       }
     ]
+  },
+  "2026-12-11": {
+    "title": "Aerospace and Defense Stocks Are Surging \u2014 Is the Pentagon Budget Boom Already Priced In?",
+    "summary": "Based on the podcast transcript, the primary market and economic topics discussed revolve around broader sector performance and macroeconomic influences driving market movements. Specifically, the hosts examine the tailwinds and valuations within the AI data center infrastructure space, noting how companies supplying picks-and-shovel components benefit from long-term demand and backlog growth despite recent stock pullbacks. \n\nAdditionally, the program analyzes broader market trends, such as the recent strength in aerospace and defense stocks driven by proposed Pentagon budgets, the disconnect between falling uranium equity prices and record-high underlying commodity prices, and the impact of geopolitical shifts on the energy and oil markets.",
+    "recommendations": [
+      {
+        "ticker": "NOW",
+        "exchange": "NYSE",
+        "recommendation": "Neutral",
+        "reason": "It is a good business with high client retention and record free cash flow, but growth is slowing, its free cash flow yield is only about 5%, and there are better options in the software/SaaS space with better valuations."
+      },
+      {
+        "ticker": "POWL",
+        "exchange": "NASDAQ",
+        "recommendation": "Buy",
+        "reason": "Considered a solid picks-and-shovel play in the AI data center infrastructure space with a clean balance sheet, no debt, strong historical revenue growth, and a reasonable mid-teens forward P/E after a recent pullback to a good support level."
+      },
+      {
+        "ticker": "SRPT",
+        "exchange": "NASDAQ",
+        "recommendation": "Neutral",
+        "reason": "The transcript mentions no meaningful discussion or analysis regarding SRPT."
+      },
+      {
+        "ticker": "FN",
+        "exchange": "NASDAQ",
+        "recommendation": "Neutral",
+        "reason": "The transcript mentions no meaningful discussion or analysis regarding FN."
+      },
+      {
+        "ticker": "CSCO",
+        "exchange": "NASDAQ",
+        "recommendation": "Neutral",
+        "reason": "The transcript mentions no meaningful discussion or analysis regarding CSCO."
+      }
+    ]
   }
 }

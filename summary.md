@@ -2,6 +2,25 @@
 
 This file contains cumulative summaries and stock ticker verdicts extracted from the InvestTalk podcast.
 
+## Episode: Aerospace and Defense Stocks Are Surging — Is the Pentagon Budget Boom Already Priced In?
+**Date:** 2026-12-11
+
+### Topic Summary
+Based on the podcast transcript, the primary market and economic topics discussed revolve around broader sector performance and macroeconomic influences driving market movements. Specifically, the hosts examine the tailwinds and valuations within the AI data center infrastructure space, noting how companies supplying picks-and-shovel components benefit from long-term demand and backlog growth despite recent stock pullbacks. 
+
+Additionally, the program analyzes broader market trends, such as the recent strength in aerospace and defense stocks driven by proposed Pentagon budgets, the disconnect between falling uranium equity prices and record-high underlying commodity prices, and the impact of geopolitical shifts on the energy and oil markets.
+
+### Stock Discussions & Verdicts
+| Ticker | Verdict | Reason |
+|---|---|---|
+| [NOW](https://www.google.com/finance/quote/NOW:NYSE) | Neutral | It is a good business with high client retention and record free cash flow, but growth is slowing, its free cash flow yield is only about 5%, and there are better options in the software/SaaS space with better valuations. |
+| [POWL](https://www.google.com/finance/quote/POWL:NASDAQ) | Buy | Considered a solid picks-and-shovel play in the AI data center infrastructure space with a clean balance sheet, no debt, strong historical revenue growth, and a reasonable mid-teens forward P/E after a recent pullback to a good support level. |
+| [SRPT](https://www.google.com/finance/quote/SRPT:NASDAQ) | Neutral | The transcript mentions no meaningful discussion or analysis regarding SRPT. |
+| [FN](https://www.google.com/finance/quote/FN:NASDAQ) | Neutral | The transcript mentions no meaningful discussion or analysis regarding FN. |
+| [CSCO](https://www.google.com/finance/quote/CSCO:NASDAQ) | Neutral | The transcript mentions no meaningful discussion or analysis regarding CSCO. |
+
+---
+
 ## Episode: Opportunity Zone Investment Capital Gains: The Tax Strategy Wealthy Investors Can't Ignore in 2027
 **Date:** 2026-12-10
 
