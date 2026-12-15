@@ -4212,5 +4212,41 @@
         "reason": "The transcript mentions no meaningful discussion or analysis regarding CSCO."
       }
     ]
+  },
+  "2026-12-14": {
+    "title": "Middle East Conflict Market Impact: How Houthi Attacks and Regional Escalation Price Into Your Portfolio",
+    "summary": "The primary economic and market topic discussed in the podcast is the impact of escalating geopolitical tensions in the Middle East\u2014specifically involving recent drone attacks and regional conflicts\u2014on global investment portfolios. \n\nThe host explains that these geopolitical risks have significant ramifications across multiple asset classes and sectors. Most directly, conflicts impacting critical supply choke points like the Strait of Ormuz and regional oil infrastructure keep crude prices elevated, which acts as a double-edged sword: it benefits upstream energy producers and refiners through higher cash flows, but also fuels broader inflation expectations and pressures the Federal Reserve to maintain higher interest rates. \n\nAdditionally, heightened geopolitical instability influences defense spending, increasing demand and order backlogs for major defense contractors as nations seek to replenish stockpiles and deter aggression. Finally, the region experiences capital flight as investors shift nervous capital away from Middle Eastern emerging markets and into safer havens like the U.S. dollar and Treasuries, demonstrating how regional conflicts propagate global economic and portfolio risks.",
+    "recommendations": [
+      {
+        "ticker": "NOG",
+        "exchange": "NYSE",
+        "recommendation": "Neutral",
+        "reason": "The company is operationally strong with rising production and decreasing debt, but its high leverage makes it vulnerable to volatile oil price swings and geopolitical risks."
+      },
+      {
+        "ticker": "TYGO",
+        "exchange": "NASDAQ",
+        "recommendation": "Watchlist",
+        "reason": "The stock is heavily beaten down and trading at distress levels (around 36 cents), representing a pure gamble rather than a solid investment despite improving margin discipline and potential GAAP profitability."
+      },
+      {
+        "ticker": "PCB",
+        "exchange": "NASDAQ",
+        "recommendation": "Watchlist",
+        "reason": "It is a small-cap community bank carrying higher risk due to concentration, but it could offer reward potential through a speculative buyout premium."
+      },
+      {
+        "ticker": "FHB",
+        "exchange": "NASDAQ",
+        "recommendation": "Hold",
+        "reason": "Hawaii's oldest and largest bank operates in a closed banking market with sticky deposits, acting as a stable play tied to the long-term outlook of the Hawaiian economy."
+      },
+      {
+        "ticker": "AVGO",
+        "exchange": "NASDAQ",
+        "recommendation": "Buy",
+        "reason": "Broadcom is viewed as one of the strongest AI names, serving as an 'arms dealer' building custom silicon for multiple hyperscalers alongside strong software revenue diversification from VMware."
+      }
+    ]
   }
 }

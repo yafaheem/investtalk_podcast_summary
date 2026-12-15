@@ -2,6 +2,27 @@
 
 This file contains cumulative summaries and stock ticker verdicts extracted from the InvestTalk podcast.
 
+## Episode: Middle East Conflict Market Impact: How Houthi Attacks and Regional Escalation Price Into Your Portfolio
+**Date:** 2026-12-14
+
+### Topic Summary
+The primary economic and market topic discussed in the podcast is the impact of escalating geopolitical tensions in the Middle East—specifically involving recent drone attacks and regional conflicts—on global investment portfolios. 
+
+The host explains that these geopolitical risks have significant ramifications across multiple asset classes and sectors. Most directly, conflicts impacting critical supply choke points like the Strait of Ormuz and regional oil infrastructure keep crude prices elevated, which acts as a double-edged sword: it benefits upstream energy producers and refiners through higher cash flows, but also fuels broader inflation expectations and pressures the Federal Reserve to maintain higher interest rates. 
+
+Additionally, heightened geopolitical instability influences defense spending, increasing demand and order backlogs for major defense contractors as nations seek to replenish stockpiles and deter aggression. Finally, the region experiences capital flight as investors shift nervous capital away from Middle Eastern emerging markets and into safer havens like the U.S. dollar and Treasuries, demonstrating how regional conflicts propagate global economic and portfolio risks.
+
+### Stock Discussions & Verdicts
+| Ticker | Verdict | Reason |
+|---|---|---|
+| [NOG](https://www.google.com/finance/quote/NOG:NYSE) | Neutral | The company is operationally strong with rising production and decreasing debt, but its high leverage makes it vulnerable to volatile oil price swings and geopolitical risks. |
+| [TYGO](https://www.google.com/finance/quote/TYGO:NASDAQ) | Watchlist | The stock is heavily beaten down and trading at distress levels (around 36 cents), representing a pure gamble rather than a solid investment despite improving margin discipline and potential GAAP profitability. |
+| [PCB](https://www.google.com/finance/quote/PCB:NASDAQ) | Watchlist | It is a small-cap community bank carrying higher risk due to concentration, but it could offer reward potential through a speculative buyout premium. |
+| [FHB](https://www.google.com/finance/quote/FHB:NASDAQ) | Hold | Hawaii's oldest and largest bank operates in a closed banking market with sticky deposits, acting as a stable play tied to the long-term outlook of the Hawaiian economy. |
+| [AVGO](https://www.google.com/finance/quote/AVGO:NASDAQ) | Buy | Broadcom is viewed as one of the strongest AI names, serving as an 'arms dealer' building custom silicon for multiple hyperscalers alongside strong software revenue diversification from VMware. |
+
+---
+
 ## Episode: Aerospace and Defense Stocks Are Surging — Is the Pentagon Budget Boom Already Priced In?
 **Date:** 2026-12-11
 
