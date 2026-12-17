@@ -2,6 +2,27 @@
 
 This file contains cumulative summaries and stock ticker verdicts extracted from the InvestTalk podcast.
 
+## Episode: What Is the Fed Put — And Is It Really Gone?
+**Date:** 2026-12-16
+
+### Topic Summary
+**Main Market and Educational Topic:**
+The primary educational theme of the podcast focuses on investor psychology, mindset, and the dangers of emotional investing. Host Justin Klein uses a prominent media pundit's emotional reaction to a major technology company as a cautionary tale, illustrating how everyday investors often fall into the trap of emotional attachment and narrative-driven decision-making. 
+
+In addition to psychological discipline, the broadcast covers key economic indicators and market mechanics. Klein discusses the impact of option expiration (Opex) weeks on short-term market volatility and trend changes, recent flash composite PMI data reflecting broader economic deceleration, and how macroeconomic factors like oil and gasoline prices directly influence consumer discretionary spending for lower-income demographics.
+
+### Stock Discussions & Verdicts
+| Ticker | Verdict | Reason |
+|---|---|---|
+| [DG](https://www.google.com/finance/quote/DG:NYSE) | Buy | Consistently profitable with a good balance sheet, currently in a decent uptrend, and benefits from anti-cyclical shopping trends during weaker economic times. |
+| [VOO](https://www.google.com/finance/quote/VOO:NYSE) | Neutral | Mentioned as the Vanguard S&P 500 ETF in listener voice bank questions, but no specific direct recommendation or extensive analysis was provided in the transcript. |
+| [CTGO](https://www.google.com/finance/quote/CTGO:NYSE) | Neutral | Not discussed or evaluated in the transcript. |
+| [BYN](https://www.google.com/finance/quote/BYN:NYSE) | Neutral | Not discussed or evaluated in the transcript. |
+| [XOM](https://www.google.com/finance/quote/XOM:NYSE) | Neutral | Not discussed or evaluated in the transcript. |
+| [CAT](https://www.google.com/finance/quote/CAT:NYSE) | Neutral | Not discussed or evaluated in the transcript. |
+
+---
+
 ## Episode: AI Export Controls and China: What the Semiconductor Arms Race Means for Tech Investors
 **Date:** 2026-12-15
 

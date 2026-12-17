@@ -4284,5 +4284,47 @@
         "reason": "Mentioned briefly in the transcript context without a clear bullish or bearish investment recommendation provided by the host."
       }
     ]
+  },
+  "2026-12-16": {
+    "title": "What Is the Fed Put \u2014 And Is It Really Gone?",
+    "summary": "**Main Market and Educational Topic:**\nThe primary educational theme of the podcast focuses on investor psychology, mindset, and the dangers of emotional investing. Host Justin Klein uses a prominent media pundit's emotional reaction to a major technology company as a cautionary tale, illustrating how everyday investors often fall into the trap of emotional attachment and narrative-driven decision-making. \n\nIn addition to psychological discipline, the broadcast covers key economic indicators and market mechanics. Klein discusses the impact of option expiration (Opex) weeks on short-term market volatility and trend changes, recent flash composite PMI data reflecting broader economic deceleration, and how macroeconomic factors like oil and gasoline prices directly influence consumer discretionary spending for lower-income demographics.",
+    "recommendations": [
+      {
+        "ticker": "DG",
+        "exchange": "NYSE",
+        "recommendation": "Buy",
+        "reason": "Consistently profitable with a good balance sheet, currently in a decent uptrend, and benefits from anti-cyclical shopping trends during weaker economic times."
+      },
+      {
+        "ticker": "VOO",
+        "exchange": "NYSE",
+        "recommendation": "Neutral",
+        "reason": "Mentioned as the Vanguard S&P 500 ETF in listener voice bank questions, but no specific direct recommendation or extensive analysis was provided in the transcript."
+      },
+      {
+        "ticker": "CTGO",
+        "exchange": "NYSE",
+        "recommendation": "Neutral",
+        "reason": "Not discussed or evaluated in the transcript."
+      },
+      {
+        "ticker": "BYN",
+        "exchange": "NYSE",
+        "recommendation": "Neutral",
+        "reason": "Not discussed or evaluated in the transcript."
+      },
+      {
+        "ticker": "XOM",
+        "exchange": "NYSE",
+        "recommendation": "Neutral",
+        "reason": "Not discussed or evaluated in the transcript."
+      },
+      {
+        "ticker": "CAT",
+        "exchange": "NYSE",
+        "recommendation": "Neutral",
+        "reason": "Not discussed or evaluated in the transcript."
+      }
+    ]
   }
 }
