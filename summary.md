@@ -2,6 +2,25 @@
 
 This file contains cumulative summaries and stock ticker verdicts extracted from the InvestTalk podcast.
 
+## Episode: Nation-State Hacks Are Now a Macro Risk
+**Date:** 2026-12-17
+
+### Topic Summary
+The primary macroeconomic and market topics discussed on this episode of *Invest Talk* include the surge in nation-state cyber attacks, the notable shift in share and debt issuance, and the changing conditions within the credit markets.
+
+The hosts examined the rising trend of nation-state-sponsored cyber warfare—originating from actors in countries like Russia and Iran—targeting critical infrastructure such as energy grids, food supply chains, and aviation networks. This emerging macro risk creates potential supply chain bottlenecks, operational disruptions, and cost-push inflation as corporations are forced to increase spending on IT infrastructure and cybersecurity. 
+
+Additionally, the show highlighted a significant shift in corporate behavior regarding capital raising. After a long period characterized by massive stock buybacks that shrunk share supplies and drove prices higher, companies—particularly major technology firms—have increasingly turned to heavy share and debt issuance. Concurrently, the credit markets are showing signs of stress, particularly within riskier low-rated (triple-C) debt and private credit sectors, as higher borrowing costs and heavy capital demands from artificial intelligence investments begin to crowd the market and pressure corporate balance sheets.
+
+### Stock Discussions & Verdicts
+| Ticker | Verdict | Reason |
+|---|---|---|
+| [MDT](https://www.google.com/finance/quote/MDT:NYSE) | Buy | The company has solid earnings, solid balance sheet, clean free cash flow, and low valuation multiples compared to historical averages, along with secular tailwinds from an aging population. |
+| [GPK](https://www.google.com/finance/quote/GPK:NYSE) | Sell | The company has very low return on equity, falling earnings expectations, a high debt load compared to its size, and a dividend payout ratio that is unsustainable. |
+| [VFMF](https://www.google.com/finance/quote/VFMF:NASDAQ) | Buy | It offers broad-based, more equally-weighted exposure with strong historical performance, diversification across multiple sectors, and performs significantly better than market-cap-weighted alternatives. |
+
+---
+
 ## Episode: What Is the Fed Put — And Is It Really Gone?
 **Date:** 2026-12-16
 

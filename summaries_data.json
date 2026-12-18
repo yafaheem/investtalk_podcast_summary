@@ -4326,5 +4326,29 @@
         "reason": "Not discussed or evaluated in the transcript."
       }
     ]
+  },
+  "2026-12-17": {
+    "title": "Nation-State Hacks Are Now a Macro Risk",
+    "summary": "The primary macroeconomic and market topics discussed on this episode of *Invest Talk* include the surge in nation-state cyber attacks, the notable shift in share and debt issuance, and the changing conditions within the credit markets.\n\nThe hosts examined the rising trend of nation-state-sponsored cyber warfare\u2014originating from actors in countries like Russia and Iran\u2014targeting critical infrastructure such as energy grids, food supply chains, and aviation networks. This emerging macro risk creates potential supply chain bottlenecks, operational disruptions, and cost-push inflation as corporations are forced to increase spending on IT infrastructure and cybersecurity. \n\nAdditionally, the show highlighted a significant shift in corporate behavior regarding capital raising. After a long period characterized by massive stock buybacks that shrunk share supplies and drove prices higher, companies\u2014particularly major technology firms\u2014have increasingly turned to heavy share and debt issuance. Concurrently, the credit markets are showing signs of stress, particularly within riskier low-rated (triple-C) debt and private credit sectors, as higher borrowing costs and heavy capital demands from artificial intelligence investments begin to crowd the market and pressure corporate balance sheets.",
+    "recommendations": [
+      {
+        "ticker": "MDT",
+        "exchange": "NYSE",
+        "recommendation": "Buy",
+        "reason": "The company has solid earnings, solid balance sheet, clean free cash flow, and low valuation multiples compared to historical averages, along with secular tailwinds from an aging population."
+      },
+      {
+        "ticker": "GPK",
+        "exchange": "NYSE",
+        "recommendation": "Sell",
+        "reason": "The company has very low return on equity, falling earnings expectations, a high debt load compared to its size, and a dividend payout ratio that is unsustainable."
+      },
+      {
+        "ticker": "VFMF",
+        "exchange": "NASDAQ",
+        "recommendation": "Buy",
+        "reason": "It offers broad-based, more equally-weighted exposure with strong historical performance, diversification across multiple sectors, and performs significantly better than market-cap-weighted alternatives."
+      }
+    ]
   }
 }
