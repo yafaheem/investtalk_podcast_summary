@@ -2,6 +2,24 @@
 
 This file contains cumulative summaries and stock ticker verdicts extracted from the InvestTalk podcast.
 
+## Episode: How Much Emergency Fund Do I You Need in Today's Economy?
+**Date:** 2026-12-22
+
+### Topic Summary
+Based on the podcast transcript, the main general educational and economic topic discussed by the hosts revolves around **personal financial security and the adequacy of emergency savings in the current economy**. 
+
+Specifically, the hosts highlight a new report revealing that nearly half of U.S. workers would be unable to cover three months of bills if they lost their jobs tomorrow, exposing widespread household vulnerability. This prompts a discussion on whether the conventional financial rule of thumb—maintaining a 3-to-6-month emergency fund—needs to be re-evaluated to better protect households and shore up their financial foundations in today's economic environment.
+
+### Stock Discussions & Verdicts
+| Ticker | Verdict | Reason |
+|---|---|---|
+| [OXY](https://www.google.com/finance/quote/OXY:NYSE) | Sell | The company's business is heavily concentrated in E&P (drilling for oil and gas, 94% of revenue) rather than midstream assets, leading to high volatility, poor 5-year returns, and no economic moat as a price taker. |
+| [ORI](https://www.google.com/finance/quote/ORI:NYSE) | Neutral | Ticker ORI is mentioned in the prompt, but it was not discussed in the transcript. |
+| [BAC](https://www.google.com/finance/quote/BAC:NYSE) | Neutral | Ticker BAC is mentioned in the prompt, but it was not discussed in the transcript. |
+| [KO](https://www.google.com/finance/quote/KO:NYSE) | Neutral | Ticker KO is mentioned in the prompt, but it was not discussed in the transcript. |
+
+---
+
 ## Episode: LNG Investment Outlook 2026–2027: Why Energy Majors Are Still Betting Big on Natural Gas
 **Date:** 2026-12-21
 

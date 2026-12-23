@@ -4416,5 +4416,35 @@
         "reason": "Appears as a stray mention in the transcript text without direct discussion of its fundamentals or a host recommendation."
       }
     ]
+  },
+  "2026-12-22": {
+    "title": "How Much Emergency Fund Do I You Need in Today's Economy?",
+    "summary": "Based on the podcast transcript, the main general educational and economic topic discussed by the hosts revolves around **personal financial security and the adequacy of emergency savings in the current economy**. \n\nSpecifically, the hosts highlight a new report revealing that nearly half of U.S. workers would be unable to cover three months of bills if they lost their jobs tomorrow, exposing widespread household vulnerability. This prompts a discussion on whether the conventional financial rule of thumb\u2014maintaining a 3-to-6-month emergency fund\u2014needs to be re-evaluated to better protect households and shore up their financial foundations in today's economic environment.",
+    "recommendations": [
+      {
+        "ticker": "OXY",
+        "exchange": "NYSE",
+        "recommendation": "Sell",
+        "reason": "The company's business is heavily concentrated in E&P (drilling for oil and gas, 94% of revenue) rather than midstream assets, leading to high volatility, poor 5-year returns, and no economic moat as a price taker."
+      },
+      {
+        "ticker": "ORI",
+        "exchange": "NYSE",
+        "recommendation": "Neutral",
+        "reason": "Ticker ORI is mentioned in the prompt, but it was not discussed in the transcript."
+      },
+      {
+        "ticker": "BAC",
+        "exchange": "NYSE",
+        "recommendation": "Neutral",
+        "reason": "Ticker BAC is mentioned in the prompt, but it was not discussed in the transcript."
+      },
+      {
+        "ticker": "KO",
+        "exchange": "NYSE",
+        "recommendation": "Neutral",
+        "reason": "Ticker KO is mentioned in the prompt, but it was not discussed in the transcript."
+      }
+    ]
   }
 }
