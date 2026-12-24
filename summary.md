@@ -2,6 +2,30 @@
 
 This file contains cumulative summaries and stock ticker verdicts extracted from the InvestTalk podcast.
 
+## Episode: Wash Sale Rule and Tax-Loss Harvesting: What Every Investor Needs to Know
+**Date:** 2026-12-23
+
+### Topic Summary
+Based on the podcast transcript, here is a summary of the main market and educational topics discussed:
+
+**Semiconductor Industry Volatility and Cyclicality**
+The hosts analyzed the broader semiconductor sector, noting its inherent volatility and heavily top-heavy nature within major tech-focused exchange-traded funds. They emphasized that the industry is deeply cyclical, moving consistently through dramatic boom-and-bust phases driven by capital expenditure cycles, shifting infrastructure demands, and external pressures such as geopolitical risks and export restrictions. The discussion highlighted that attractive entry points typically materialize only after prolonged downturns when market sentiment shifts from hope to widespread despondency and weak hands exit the sector.
+
+**Tax-Loss Harvesting and Portfolio Management**
+Looking toward year-end financial planning, the hosts introduced key educational concepts regarding portfolio maintenance, specifically tax-loss harvesting and the wash-sale rule. They explained how investors can strategically utilize losing positions to offset capital gains and reduce their overall tax burden. Additionally, they touched upon broader portfolio health signals, noting when an investor's asset mix might require rebalancing to better align with changing market conditions and long-term financial strategies.
+
+### Stock Discussions & Verdicts
+| Ticker | Verdict | Reason |
+|---|---|---|
+| [SMH](https://www.google.com/finance/quote/SMH:NASDAQ) | Neutral | The semiconductor ETF offers a good mix and diversification for the sector, but the industry is inherently cyclical, top-heavy, and faces near-term overhangs like export bans and AI infrastructure return doubts. |
+| [FNMA](https://www.google.com/finance/quote/FNMA:OTCMKTS) | Neutral | Investing in Fannie May is essentially a political bet on whether it will exit conservatorship and relist, driven largely by upcoming policy deadlines rather than purely fundamental business metrics. |
+| [CPRT](https://www.google.com/finance/quote/CPRT:NASDAQ) | Neutral | Mentioned in the transcript context implicitly, but no specific opinion or recommendation was provided. |
+| [XBB](https://www.google.com/finance/quote/XBB:NASDAQ) | Neutral | Mentioned in the transcript context implicitly, but no specific opinion or recommendation was provided. |
+| [LECO](https://www.google.com/finance/quote/LECO:NYSE) | Neutral | Brought up via voice bank questions regarding value stocks and Lincoln Electric, but no direct buy or sell recommendation was articulated in this segment. |
+| [BB](https://www.google.com/finance/quote/BB:NYSE) | Neutral | Mentioned in the transcript context implicitly, but no specific opinion or recommendation was provided. |
+
+---
+
 ## Episode: How Much Emergency Fund Do I You Need in Today's Economy?
 **Date:** 2026-12-22
 
