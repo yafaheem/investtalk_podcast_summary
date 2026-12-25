@@ -2,6 +2,23 @@
 
 This file contains cumulative summaries and stock ticker verdicts extracted from the InvestTalk podcast.
 
+## Episode: InvestTalk Holiday Special
+**Date:** 2026-12-24
+
+### Topic Summary
+The main topic discussed in the podcast transcript is an end-of-year financial market review for 2026 and a look ahead to economic and market expectations for 2027. The hosts evaluate major investment trends, retail investor behaviors, and portfolio strategies from the past year. They highlight what they consider "naughty" market trends—such as the proliferation of misunderstood high-yield covered call ETFs, highly speculative leveraged and inverse ETFs, and the rise of prediction markets—contrasting them with "nice" practices like holding investments through market corrections, rebalancing portfolios, focusing on inflation hedges, and increased financial engagement among younger generations. 
+
+Additionally, the hosts review their previous year's predictions and outline their forecasts and "outliers" for the upcoming year. Their forward-looking economic discussion touches on persistent, sticky inflation, struggling housing markets, broadening corporate earnings growth beyond concentrated technology sectors, and the transition of capital from AI infrastructure builders to end-user industries. They conclude with core educational takeaways for investors, emphasizing the importance of prioritizing durable corporate earnings over speculative narratives and recognizing the severe risks associated with financial leverage.
+
+### Stock Discussions & Verdicts
+| Ticker | Verdict | Reason |
+|---|---|---|
+| [SPY](https://www.google.com/finance/quote/SPY:AMEX) | Neutral | Mentioned in the context of the S&P 500 experiencing a volatile year, reaching correction territory by late November and giving up some gains. |
+| [VIX](https://www.google.com/finance/quote/VIX:CBOE) | Neutral | Discussed in relation to volatility and whether short volatility or VIX-related products blew up during market turbulence. |
+| [AAPL](https://www.google.com/finance/quote/AAPL:NASDAQ) | Neutral | Mentioned generally as part of the broader discussion on big tech and market capitalization weighting. |
+
+---
+
 ## Episode: Wash Sale Rule and Tax-Loss Harvesting: What Every Investor Needs to Know
 **Date:** 2026-12-23
 
