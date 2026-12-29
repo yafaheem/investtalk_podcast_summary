@@ -2,6 +2,24 @@
 
 This file contains cumulative summaries and stock ticker verdicts extracted from the InvestTalk podcast.
 
+## Episode: Chip Wars: How New US Semiconductor Export Controls Are Reshaping Tech Investing
+**Date:** 2026-12-28
+
+### Topic Summary
+The podcast episode primarily focuses on the intersection of recent legislative actions, macroeconomic shifts, and how these factors reshape tech and market investing heading into 2027. A major topic of discussion is the unanimous passage of sweeping new U.S. semiconductor export control legislation. The hosts analyze how this law—which formalizes and adds severe penalties, tracking mechanisms, and strict licensing tiers to previous executive orders—aims to restrict advanced chip access for countries of concern like China. While this creates a more rigid and regulated framework, it also provides much-needed statutory clarity and a clear roadmap for tech investors and supply chain operators navigating geopolitical tensions and potential retaliatory measures.
+
+Additionally, the hosts explore evolving macroeconomic indicators, such as the changing dynamics of the monthly jobs report and unemployment rates. They discuss how a declining "break-even monthly payroll gain" means standard rules of thumb regarding jobs and unemployment are shifting due to changes in labor supply. Furthermore, the episode addresses broader investor concerns regarding risk analysis and asset diversification. The hosts emphasize the importance of holding hard assets and commodities as non-correlated protections against extreme tail risks and increasing global conflicts, while maintaining a clear and realistic perspective on how to structure portfolios for long-term resilience.
+
+### Stock Discussions & Verdicts
+| Ticker | Verdict | Reason |
+|---|---|---|
+| [BROS](https://www.google.com/finance/quote/BROS:NYSE) | Watchlist | The company is growing at a high pace, but growth is getting harder, customer traffic is slowing down to near zero, costs are rising, and guidance was trimmed. The host advises against catching a company right as it hits its 52-week lows. |
+| [CRK](https://www.google.com/finance/quote/CRK:NYSE) | Sell | Comstock Resources is a levered bet on natural gas with thin margins, deeply negative free cash flow, and about $2 billion in debt against a $3 billion market cap. The host advises not to catch this falling knife while the company is still in the middle of balance sheet repair. |
+| [PLNT](https://www.google.com/finance/quote/PLNT:NYSE) | Watchlist | Although the business is highly cash-generative with solid cash on hand and a recovery in its membership base, same-club sales growth has slowed significantly compared to previous years, prompting the host to pass on entering a position at this stage. |
+| [POWL](https://www.google.com/finance/quote/POWL:NASDAQ) | Hold | Powell Industries is a quality name with record revenues, backlog, and margins driven by AI infrastructure and data center demand, but because orders are lumpy and the AI capex theme is facing potential volatility, the host suggests trimming or reducing target weight if sitting on large profits. |
+
+---
+
 ## Episode: Best of Caller Questions - Christmas Day
 **Date:** 2026-12-25
 
