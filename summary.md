@@ -2,6 +2,22 @@
 
 This file contains cumulative summaries and stock ticker verdicts extracted from the InvestTalk podcast.
 
+## Episode: End of Year Check List
+**Date:** 2026-12-29
+
+### Topic Summary
+The main educational and market topic discussed in the podcast is year-end and beginning-of-the-year personal finance strategies, focusing on portfolio rebalancing, tax management, and retirement account contributions. 
+
+The hosts discuss actionable steps for investors as a calendar year closes, such as utilizing tax-loss harvesting in taxable accounts to free up cash and rebalance portfolios, while executing major rebalancing moves in tax-sheltered accounts to avoid unnecessary taxable events. They also emphasize handling required minimum distributions (RMDs) and exploring qualified charitable distributions (QCDs) or donor-advised funds to manage adjusted gross income and lower tax liability. Additionally, the conversation highlights strategies for monitoring state and local tax (SALT) caps, charitable contribution rules, and maximizing workplace retirement plans (like 401ks) by aligning contributions with upcoming contribution limits and catch-up rules.
+
+Finally, the discussion shifts toward holistic asset allocation and target re-evaluation across different asset classes, such as equities and bonds. The hosts stress that investors should routinely reassess their personal goals, life stages, and cash reserve requirements rather than simply rebalancing back to static targets, noting that risk tolerance and spending needs naturally evolve over time.
+
+### Stock Discussions & Verdicts
+| Ticker | Verdict | Reason |
+|---|---|---|
+
+---
+
 ## Episode: Chip Wars: How New US Semiconductor Export Controls Are Reshaping Tech Investing
 **Date:** 2026-12-28
 
