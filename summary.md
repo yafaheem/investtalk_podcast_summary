@@ -2,6 +2,27 @@
 
 This file contains cumulative summaries and stock ticker verdicts extracted from the InvestTalk podcast.
 
+## Episode: How to Invest in Nuclear Energy: From Turkey's Akkuyu Plant to a Global Power Renaissance
+**Date:** 2026-12-30
+
+### Topic Summary
+**Main Educational and Market Topic Discussed:**
+
+A major market and regulatory topic discussed on the show involves the Securities and Exchange Commission's (SEC) recent decision to repeal Rule 611 of Regulation NMS (known as the order protection rule) and Rule 610E. Since 2005, Rule 611 has prohibited trading venues from executing a stock order at a price worse than the best publicly displayed price across US exchanges. By removing these rules—along with definitions for trade-throughs and intermarket sweep orders—the SEC is relying instead on general best-execution obligations enforced by FINRA. 
+
+The hosts explored the broader implications of this regulatory shift, noting why certain major market players have challenged the repeal through legal petitions. While supporters argue the rule was designed for an outdated market structure, critics and industry participants point out that the requirement helped maintain sharp, competitive quotes across public exchanges. The upcoming transition in market execution rules highlights how modern equity markets, retail order routing, and exchange competition operate under evolving regulatory frameworks.
+
+### Stock Discussions & Verdicts
+| Ticker | Verdict | Reason |
+|---|---|---|
+| [CAMT](https://www.google.com/finance/quote/CAMT:NASDAQ) | Watchlist | The host is hesitating to enter a position due to high volatility as a high-beta AI proxy, flat gross margins near 50%, customer concentration in advanced packaging, and global geopolitical risks. |
+| [FRSH](https://www.google.com/finance/quote/FRSH:NASDAQ) | Neutral | The transcript mentions that Dutch Bros (BROS) was discussed on a previous episode, but FRSH (Freshworks) is not explicitly discussed or analyzed by the host in this transcript. |
+| [SYF](https://www.google.com/finance/quote/SYF:NYSE) | Sell | The hosts note they recently sold the stock for clients to deploy capital elsewhere, citing concerns over lower-credit consumer exposure, potential Q4 slowdowns, headline sensitivity, and regulatory risks regarding credit card interest caps. |
+| [MP](https://www.google.com/finance/quote/MP:NYSE) | Watchlist | While it is a unique play on domestic rare earth minerals with strong revenue growth and Department of Defense backing, the host notes it has high valuation (254x forward earnings), negative free cash flow, and high volatility, preferring a more compelling entry point before stepping in. |
+| [FLS](https://www.google.com/finance/quote/FLS:NYSE) | Neutral | FLS (Flowserve) is not discussed or analyzed by the hosts in this transcript. |
+
+---
+
 ## Episode: End of Year Check List
 **Date:** 2026-12-29
 
