@@ -2,6 +2,28 @@
 
 This file contains cumulative summaries and stock ticker verdicts extracted from the InvestTalk podcast.
 
+## Episode: Stock Market Outlook 2027: Can the Bull Run Survive a World on Edge?
+**Date:** 2026-12-31
+
+### Topic Summary
+The main economic and market topics discussed on the podcast focus on year-end financial reflections, the macroeconomic impacts of a surging U.S. dollar, and significant demographic shifts across the country. 
+
+The hosts analyzed the close of the stock market year, noting that the S&P 500 experienced a deceleration in annual gains alongside a notable "P/E bear market," where forward price-to-earnings ratios compressed significantly because corporate earnings grew faster than stock prices. Despite lingering geopolitical headwinds, trade tensions, and sticky inflation narratives, the hosts expressed a constructive outlook for the coming year, emphasizing that historical bull markets are still relatively moderate in duration and that valuations have become more reasonable after a year of market broadening.
+
+Additionally, the discussion highlighted the invisible tax that a surging U.S. dollar imposes on international equity diversification and American Depository Receipts (ADRs), where strong currency translation losses diminish foreign returns. Finally, the program examined a Census Bureau report revealing record-low U.S. population growth and a historic divergence among states, where numerous states experienced shrinking populations while the South and select other regions absorbed massive domestic migration—a trend with major long-term implications for local housing markets, tax bases, infrastructure, and regional economic growth.
+
+### Stock Discussions & Verdicts
+| Ticker | Verdict | Reason |
+|---|---|---|
+| [VDE](https://www.google.com/finance/quote/VDE:NYSE) | Buy | It is a broadly diversified energy ETF that moves more slowly, but provides solid pure energy exposure if oil stays elevated and demand continues to drive energy higher. |
+| [BN](https://www.google.com/finance/quote/BN:NYSE) | Neutral | Brookfield is a diversified alternative asset manager with a volatile beta, massive real estate exposure, and some divisions struggling despite the strength of its infrastructure investments. |
+| [PINS](https://www.google.com/finance/quote/PINS:NYSE) | Sell | Revenue growth has slowed down, international shrinkage is occurring due to regulatory impacts in the EU, and it is lagging behind the digital advertising growth of meta and alphabet. |
+| [AZTA](https://www.google.com/finance/quote/AZTA:NASDAQ) | Watchlist | The life sciences company has had a huge run and shows margin expansion, but it is trading at 70 times forward earnings, has a negative return on equity, and is currently very volatile. |
+| [KBH](https://www.google.com/finance/quote/KBH:NYSE) | Hold | Trading at a cheap price-to-book value of 0.6, it faces short-term headwinds from higher mortgage rates and weak demand, but could be a solid entry point for long-term investors. |
+| [PCTY](https://www.google.com/finance/quote/PCTY:NASDAQ) | Buy | It is a steady, profitable compounder with strong recurring revenue growth, margin expansion, and a reasonable valuation around 18 times forward-looking earnings. |
+
+---
+
 ## Episode: How to Invest in Nuclear Energy: From Turkey's Akkuyu Plant to a Global Power Renaissance
 **Date:** 2026-12-30
 
