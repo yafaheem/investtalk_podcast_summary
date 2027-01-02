@@ -2,6 +2,27 @@
 
 This file contains cumulative summaries and stock ticker verdicts extracted from the InvestTalk podcast.
 
+## Episode: Best of Caller Questions - New Year's Special
+**Date:** 2027-01-01
+
+### Topic Summary
+**Summary of Market and Economic Topics**
+
+The podcast discussion covers several foundational economic, tax-planning, and portfolio-management topics relevant to investors navigating current market conditions. 
+
+First, the hosts address macroeconomic indicators like yield curve inversions, noting that despite historical patterns signaling impending recessions, the modern economic environment features unique dynamics—such as massive government deficits, fiscal dominance, and heavy reliance on short-term Treasury issuances—which act as ongoing structural stimulus and complicate traditional recession forecasting. 
+
+In the realm of personal finance and tax strategy, the hosts offer educational guidance on Roth conversions ("bracket filling") for retirees looking to strategically minimize their lifetime tax burdens before required minimum distributions (RMDs) begin. They also explain the mechanics of dividend reinvestment in a zero-commission trading environment, contrasting passive strategies with active cash deployment, and clarify the fundamental differences between public versus private equity and credit markets. 
+
+Finally, the discussion touches on broader structural aspects of the stock market, including the economic advantages of holding stable, cash-generative businesses like railroads, the importance of relying on GAAP (Generally Accepted Accounting Principles) metrics rather than non-GAAP figures for accurate corporate evaluation, and the potential risks retail investors face from regulatory shifts surrounding day-trading rules.
+
+### Stock Discussions & Verdicts
+| Ticker | Verdict | Reason |
+|---|---|---|
+| [I](https://www.google.com/finance/quote/I:NYSE) | Watchlist | The transcript discusses various broader market strategies, asset classes, and sector lessons (such as energy, pipelines, and railroads), but does not specifically provide a bullish or bearish thesis, financial analysis, or direct buy/sell recommendation for the ticker I (Intelsat or similar). Therefore, it should simply be placed on a watchlist for further research based on general market context. |
+
+---
+
 ## Episode: Stock Market Outlook 2027: Can the Bull Run Survive a World on Edge?
 **Date:** 2026-12-31
 
